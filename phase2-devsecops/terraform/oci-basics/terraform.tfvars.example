@@ -1,0 +1,6 @@
+# Copy to terraform.tfvars and fill in YOUR values. Never commit terraform.tfvars.
+tenancy_ocid     = "ocid1.tenancy.oc1..REPLACE_ME"
+user_ocid        = "ocid1.user.oc1..REPLACE_ME"
+fingerprint      = "aa:bb:cc:REPLACE_ME"
+region           = "ap-mumbai-1"
+private_key_path = "~/Documents/.oci/oci_api_key.pem"

@@ -15,3 +15,13 @@ Thumbs.db
 
 # Folders to skip
 .ssh/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# Keys
+*.pem
